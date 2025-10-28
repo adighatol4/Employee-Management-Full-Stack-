@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\final fulll-stack project\\EmployeeManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\employeemanagementapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\employeemanagementapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\final fulll-stack project\\employeemanagementapi\\employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C41D517B-2201-45FF-952D-93B660B9F5F9}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\appsettings.json",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T04:43:10.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Services\\AuthService.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwE4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:17:55.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:21:43.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\IAuthService.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:17:29.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Services\\IEmployeeService.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:18:50.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:14:01.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\DTOs\\LoginResponse.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:44:58.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:23:29.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Helpers\\JwtHelper.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:17:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:23:05.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:46:54.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:44:06.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:44:34.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Program.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:49:32.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SignupRequest.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\SignupRequest.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\SignupRequest.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\SignupRequest.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\SignupRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:13:30.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\User.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\User.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:43:36.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\LoginResponse.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:14:26.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeManagementAPI",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeToolTip": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T05:03:59.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251024045651_m3.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20251024045651_m3.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:56:52.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251024045131_initi.cs",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20251024045131_initi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:51:32.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeManagementAPI.csproj",
+              "DocumentMoniker": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ToolTip": "D:\\final fulll-stack project\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeToolTip": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T04:41:23.476Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

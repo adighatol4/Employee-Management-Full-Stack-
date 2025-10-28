@@ -1,0 +1,260 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.back-button {
+    margin-right: 10px;
+}
+
+.header-section h1 {
+    flex: 1;
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.employee-card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.profile-avatar mat-icon {
+    font-size: 60px;
+    width: 60px;
+    height: 60px;
+    color: white;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 8px 0;
+}
+
+.profile-info .designation {
+    font-size: 18px;
+    color: #666;
+    margin: 0 0 12px 0;
+}
+
+.info-section {
+    padding: 24px 0;
+}
+
+.info-section h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-section h3 mat-icon {
+    color: #667eea;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.info-item label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-item p {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+    word-break: break-word;
+}
+
+.info-item a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.info-item a:hover {
+    text-decoration: underline;
+}
+
+.salary {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    color: #4caf50 !important;
+}
+
+.status-active {
+    color: #4caf50 !important;
+    font-weight: 600 !important;
+}
+
+.status-inactive {
+    color: #f44336 !important;
+    font-weight: 600 !important;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    width: 100%;
+}
+
+.card-actions .action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.card-actions button mat-icon {
+    margin-right: 8px;
+}
+
+.error-state {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.error-state mat-icon {
+    font-size: 80px;
+    width: 80px;
+    height: 80px;
+    color: #f44336;
+    margin-bottom: 20px;
+}
+
+.error-state h2 {
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Print Styles */
+@media print {
+
+    .header-section,
+    .card-actions,
+    .print-button {
+        display: none !important;
+    }
+
+    .container {
+        padding: 0;
+    }
+
+    .employee-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .profile-avatar {
+        background: #667eea !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px 10px;
+    }
+
+    .header-section h1 {
+        font-size: 22px;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-avatar {
+        width: 80px;
+        height: 80px;
+    }
+
+    .profile-avatar mat-icon {
+        font-size: 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .profile-info h2 {
+        font-size: 24px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card-actions .action-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .card-actions .action-buttons button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,157 @@
+<app-loader [isLoading]="isLoading"></app-loader>
+
+<div class="auth-container">
+    <mat-card class="auth-card">
+        <mat-card-header>
+            <mat-card-title>
+                <h1>Create Account</h1>
+                <p>Register to access the system</p>
+            </mat-card-title>
+        </mat-card-header>
+
+        <mat-card-content>
+            <form #signupForm="ngForm" (ngSubmit)="onSubmit()">
+                <!-- Full Name -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Full Name</mat-label>
+                    <input matInput type="text" name="fullName" [(ngModel)]="signupData.fullName" required
+                        placeholder="Aditya Ghatol" #fullName="ngModel">
+                    <mat-icon matPrefix>person</mat-icon>
+                    <mat-error *ngIf="fullName.invalid && fullName.touched">
+                        Full name is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Email -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Email</mat-label>
+                    <input matInput type="email" name="email" [(ngModel)]="signupData.email" required email
+                        placeholder="adi@example.com" #email="ngModel">
+                    <mat-icon matPrefix>email</mat-icon>
+                    <mat-error *ngIf="email.invalid && email.touched">
+                        <span *ngIf="email.errors?.['required']">Email is required</span>
+                        <span *ngIf="email.errors?.['email']">Invalid email format</span>
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Password -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Password</mat-label>
+                    <input matInput [type]="hidePassword ? 'password' : 'text'" name="password"
+                        [(ngModel)]="signupData.password" required minlength="6" placeholder="Min 6 characters"
+                        #password="ngModel">
+                    <mat-icon matPrefix>lock</mat-icon>
+                    <button mat-icon-button matSuffix type="button" (click)="togglePasswordVisibility()">
+                        <mat-icon>{{hidePassword ? 'visibility_off' : 'visibility'}}</mat-icon>
+                    </button>
+                    <mat-error *ngIf="password.invalid && password.touched">
+                        <span *ngIf="password.errors?.['required']">Password is required</span>
+                        <span *ngIf="password.errors?.['minlength']">Min 6 characters</span>
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Phone Number -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Phone Number</mat-label>
+                    <input matInput type="tel" name="phoneNumber" [(ngModel)]="signupData.phoneNumber" required
+                        placeholder="1234567890" #phoneNumber="ngModel">
+                    <mat-icon matPrefix>phone</mat-icon>
+                    <mat-error *ngIf="phoneNumber.invalid && phoneNumber.touched">
+                        Phone number is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Designation -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Designation</mat-label>
+                    <mat-select name="designation" [(ngModel)]="signupData.designation" required #designation="ngModel">
+                        <mat-option *ngFor="let des of designations" [value]="des">
+                            {{des}}
+                        </mat-option>
+                    </mat-select>
+                    <mat-icon matPrefix>work</mat-icon>
+                    <mat-error *ngIf="designation.invalid && designation.touched">
+                        Designation is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Department -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Department</mat-label>
+                    <mat-select name="department" [(ngModel)]="signupData.department" required #department="ngModel">
+                        <mat-option *ngFor="let dept of departments" [value]="dept">
+                            {{dept}}
+                        </mat-option>
+                    </mat-select>
+                    <mat-icon matPrefix>business</mat-icon>
+                    <mat-error *ngIf="department.invalid && department.touched">
+                        Department is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Address -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Address</mat-label>
+                    <textarea matInput name="address" [(ngModel)]="signupData.address" required rows="2"
+                        placeholder="Enter your address" #address="ngModel"></textarea>
+                    <mat-icon matPrefix>home</mat-icon>
+                    <mat-error *ngIf="address.invalid && address.touched">
+                        Address is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Date of Joining -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Date of Joining</mat-label>
+                    <input matInput [matDatepicker]="picker" name="dateOfJoining" [(ngModel)]="signupData.dateOfJoining"
+                        required placeholder="Select date" #dateOfJoining="ngModel">
+                    <mat-icon matPrefix>calendar_today</mat-icon>
+                    <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+                    <mat-datepicker #picker></mat-datepicker>
+                    <mat-error *ngIf="dateOfJoining.invalid && dateOfJoining.touched">
+                        Date of joining is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Role -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Role</mat-label>
+                    <mat-select name="role" [(ngModel)]="signupData.role" required #role="ngModel">
+                        <mat-option *ngFor="let r of roles" [value]="r">
+                            {{r}}
+                        </mat-option>
+                    </mat-select>
+                    <mat-icon matPrefix>admin_panel_settings</mat-icon>
+                    <mat-error *ngIf="role.invalid && role.touched">
+                        Role is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Salary -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Salary</mat-label>
+                    <input matInput type="number" name="salary" [(ngModel)]="signupData.salary" required min="0"
+                        placeholder="50000" #salary="ngModel">
+                    <mat-icon matPrefix>currency_rupee</mat-icon>
+                    <mat-error *ngIf="salary.invalid && salary.touched">
+                        Salary is required
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Submit Button -->
+                <button mat-raised-button color="primary" type="submit" [disabled]="signupForm.invalid || isLoading"
+                    class="submit-button">
+                    <mat-icon>person_add</mat-icon>
+                    Create Account
+                </button>
+
+                <!-- Login Link -->
+                <div class="login-link">
+                    <p>Already have an account?
+                        <a routerLink="/login">Sign In</a>
+                    </p>
+                </div>
+            </form>
+        </mat-card-content>
+    </mat-card>
+</div>

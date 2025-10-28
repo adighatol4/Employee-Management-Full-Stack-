@@ -1,0 +1,160 @@
+<app-loader [isLoading]="isLoading"></app-loader>
+
+<div class="container" *ngIf="employee">
+  <!-- Header Section -->
+  <div class="header-section">
+    <button mat-icon-button (click)="goBack()" class="back-button">
+      <mat-icon>arrow_back</mat-icon>
+    </button>
+    <h1>Employee Details</h1>
+
+        <!--  This is for printing employees data into pdf we used window.print() -->
+    <div class="action-buttons">
+      <button mat-icon-button (click)="printEmployee()" matTooltip="Print" class="print-button">
+        <mat-icon>print</mat-icon>
+      </button>
+    </div>
+  </div>
+
+  <!-- Employee Card -->
+  <mat-card class="employee-card">
+    <mat-card-header>
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <mat-icon>person</mat-icon>
+        </div>
+        <div class="profile-info">
+          <h2>{{employee.fullName}}</h2>
+          <p class="designation">{{employee.designation}} | {{employee.department}}</p>
+          <mat-chip [color]="getStatusColor()" selected>
+            {{employee.status}}
+          </mat-chip>
+        </div>
+      </div>
+    </mat-card-header>
+
+    <mat-divider></mat-divider>
+
+    <mat-card-content>
+      <!-- Personal Information Section -->
+      <div class="info-section">
+        <h3>
+          <mat-icon>badge</mat-icon>
+          Personal Information
+        </h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Employee ID</label>
+            <p>{{employee.id}}</p>
+          </div>
+          <div class="info-item">
+            <label>Full Name</label>
+            <p>{{employee.fullName}}</p>
+          </div>
+          <div class="info-item">
+            <label>Email Address</label>
+            <p>
+              <a [href]="'mailto:' + employee.email">{{employee.email}}</a>
+            </p>
+          </div>
+          <div class="info-item">
+            <label>Phone Number</label>
+            <p>
+              <a [href]="'tel:' + employee.phoneNumber">{{employee.phoneNumber}}</a>
+            </p>
+          </div>
+          <div class="info-item full-width">
+            <label>Address</label>
+            <p>{{employee.address}}</p>
+          </div>
+        </div>
+      </div>
+
+      <mat-divider></mat-divider>
+
+      <!-- Employment Information Section -->
+      <div class="info-section">
+        <h3>
+          <mat-icon>work</mat-icon>
+          Employment Information
+        </h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Designation</label>
+            <p>{{employee.designation}}</p>
+          </div>
+          <div class="info-item">
+            <label>Department</label>
+            <p>{{employee.department}}</p>
+          </div>
+          <div class="info-item">
+            <label>Date of Joining</label>
+            <p>{{formatDate(employee.dateOfJoining)}}</p>
+          </div>
+          <div class="info-item">
+            <label>Employment Status</label>
+            <p [class]="employee.status === 'Active' ? 'status-active' : 'status-inactive'">
+              {{employee.status}}
+            </p>
+          </div>
+          <div class="info-item">
+            <label>Salary</label>
+            <p class="salary">{{formatSalary(employee.salary)}}</p>
+          </div>
+        </div>
+      </div>
+
+      <mat-divider></mat-divider>
+
+      <!-- System Information Section -->
+      <div class="info-section">
+        <h3>
+          <mat-icon>info</mat-icon>
+          System Information
+        </h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Created At</label>
+            <p>{{formatDate(employee.createdAt || '')}}</p>
+          </div>
+          <div class="info-item">
+            <label>Last Updated</label>
+            <p>{{formatDate(employee.updatedAt || '')}}</p>
+          </div>
+        </div>
+      </div>
+    </mat-card-content>
+
+    <mat-divider></mat-divider>
+
+    <mat-card-actions>
+      <div class="card-actions">
+        <button mat-button (click)="goBack()">
+          <mat-icon>arrow_back</mat-icon>
+          Back to List
+        </button>
+        <div class="action-buttons">
+          <button mat-raised-button color="accent" (click)="editEmployee()" *ngIf="isAdmin">
+            <mat-icon>edit</mat-icon>
+            Edit
+          </button>
+          <button mat-raised-button color="warn" (click)="deleteEmployee()" *ngIf="isAdmin">
+            <mat-icon>delete</mat-icon>
+            Delete
+          </button>
+        </div>
+      </div>
+    </mat-card-actions>
+  </mat-card>
+</div>
+
+<!-- Loading State -->
+<div class="container" *ngIf="!employee && !isLoading">
+  <div class="error-state">
+    <mat-icon>error_outline</mat-icon>
+    <h2>Employee Not Found</h2>
+    <button mat-raised-button color="primary" (click)="goBack()">
+      Back to List
+    </button>
+  </div>
+</div>

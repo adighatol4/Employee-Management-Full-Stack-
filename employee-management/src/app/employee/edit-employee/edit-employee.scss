@@ -1,0 +1,172 @@
+/* Container */
+.edit-employee-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Card Styling */
+.employee-card {
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.form-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.back-button {
+    min-width: 100px;
+}
+
+/* Form Layout */
+.employee-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Form Row */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Full Width Field */
+.form-field-full {
+    width: 100%;
+}
+
+/* Form Field Styling */
+.form-field {
+    width: 100%;
+}
+
+mat-form-field {
+    width: 100%;
+}
+
+/* Error Messages */
+mat-error {
+    font-size: 12px;
+    color: #f44336;
+    margin-top: 4px;
+}
+
+/* Buttons Container */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* Button Styling */
+.submit-button {
+    min-width: 120px;
+    height: 42px;
+    font-weight: 500;
+}
+
+.cancel-button {
+    min-width: 120px;
+    height: 42px;
+}
+
+/* Loading Spinner */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .edit-employee-container {
+        margin: 20px;
+        padding: 10px;
+    }
+
+    .employee-card {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .form-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .submit-button,
+    .cancel-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-header h2 {
+        font-size: 20px;
+    }
+
+    .employee-card {
+        padding: 15px;
+    }
+}
+
+/* Input Focus States */
+mat-form-field.mat-focused .mat-form-field-label {
+    color: #3f51b5;
+}
+
+mat-form-field.mat-focused .mat-form-field-ripple {
+    background-color: #3f51b5;
+}
+
+/* Disabled State */
+mat-form-field.mat-form-field-disabled {
+    opacity: 0.6;
+}
+
+/* Success State (for after save) */
+.save-success {
+    animation: successPulse 0.5s ease-in-out;
+}
+
+@keyframes successPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+}

@@ -1,0 +1,39 @@
+<!-- Navigation Bar -->
+<mat-toolbar color="primary" *ngIf="isLoggedIn">
+  <span>{{ title }}</span>
+  <span class="spacer"></span>
+  
+  <!-- Navigation Links -->
+  <button mat-button routerLink="/employees">
+    <mat-icon>people</mat-icon>
+    Employees
+  </button>
+
+  <button mat-button routerLink="/employees/add" *ngIf="isAdmin()">
+    <mat-icon>person_add</mat-icon>
+    Add Employee
+  </button>
+
+  <!-- User Menu -->
+  <button mat-button [matMenuTriggerFor]="userMenu">
+    <mat-icon>account_circle</mat-icon>
+    {{ userName }}
+    <mat-icon>arrow_drop_down</mat-icon>
+  </button>
+  
+  <mat-menu #userMenu="matMenu">
+    <button mat-menu-item disabled>
+      <mat-icon>badge</mat-icon>
+      <span>Role: {{ userRole }}</span>
+    </button>
+    <mat-divider></mat-divider>
+    <button mat-menu-item (click)="logout()">
+      <mat-icon>logout</mat-icon>
+      <span>Logout</span>
+    </button>
+  </mat-menu>
+</mat-toolbar>
+
+<!-- Main Content -->
+<router-outlet></router-outlet>
+

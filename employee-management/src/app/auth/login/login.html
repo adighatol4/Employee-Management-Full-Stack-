@@ -1,0 +1,61 @@
+<app-loader [isLoading]="isLoading"></app-loader>
+
+<div class="auth-container">
+    <mat-card class="auth-card">
+        <mat-card-header>
+            <mat-card-title>
+                <h1>Employee Management System</h1>
+                <p>Sign in to continue</p>
+            </mat-card-title>
+        </mat-card-header>
+
+        <mat-card-content>
+            <form #loginForm="ngForm" (ngSubmit)="onSubmit()">
+                <!-- Email Field -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Email</mat-label>
+                    <input matInput type="email" name="email" [(ngModel)]="loginData.email" required email
+                        maxlength="25" placeholder="admin@test.com" #email="ngModel">
+                    <mat-icon matPrefix>email</mat-icon>
+                    <mat-error *ngIf="email.invalid && email.touched">
+                        <span *ngIf="email.errors?.['required']">Email is required</span>
+                        <span *ngIf="email.errors?.['email']">Invalid email format</span>
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Password Field -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Password</mat-label>
+                    <input maxlength="11" matInput [type]="hidePassword ? 'password' : 'text'" name="password"
+                        [(ngModel)]="loginData.password" required minlength="6" [(ngModel)]="loginData.password"
+                        required maxlength="10" placeholder="Enter your password" #password="ngModel">
+                    <mat-icon matPrefix>lock</mat-icon>
+                    <button mat-icon-button matSuffix type="button" (click)="togglePasswordVisibility()"
+                        [attr.aria-label]="'Hide password'" [attr.aria-pressed]="hidePassword">
+                        <mat-icon>{{hidePassword ? 'visibility_off' : 'visibility'}}</mat-icon>
+                    </button>
+                    <mat-error *ngIf="password.invalid && password.touched">
+                        <span *ngIf="password.errors?.['required']">Password is required</span>
+                        <span *ngIf="password.errors?.['minlength']">Password must be at least 6 characters</span>
+                        <span *ngIf="password.errors?.['maxlength']">Password must be below or equal to 10
+                            characters</span>
+                    </mat-error>
+                </mat-form-field>
+
+                <!-- Login Button -->
+                <button mat-raised-button color="primary" type="submit" [disabled]="loginForm.invalid || isLoading"
+                    class="submit-button">
+                    <mat-icon>login</mat-icon>
+                    Sign In
+                </button>
+
+                <!-- Signup Link -->
+                <div class="signup-link">
+                    <p>Don't have an account?
+                        <a routerLink="/signup">Create Account</a>
+                    </p>
+                </div>
+            </form>
+        </mat-card-content>
+    </mat-card>
+</div>
